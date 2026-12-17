@@ -10,8 +10,9 @@
       <!-- 聯絡資訊區塊 -->
       <div class="contact-info col-12 col-md-5">
         <h5 class="mb-3">聯絡我們</h5>
-        <p class="mb-1">330桃園市桃園區泰山里復興路393號5樓之1</p>
-        <p class="mb-1">03-3336534</p>
+        <p class="mb-1">320桃園市中壢區東興里龍岡路一段125號4樓</p>
+        <p class="mb-1">03-4570618</p>
+        <p class="mb-1">喜樂教會辦公室</p>
         <p class="mb-1">
           <p>桃園牧區</p>
           <a href="https://www.instagram.com/taoyuanjoy2020/" target="_blank" rel="noopener">Instagram</a> / 
